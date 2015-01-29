@@ -17,4 +17,4 @@ git 쓸때 주의사항
 
 상태확인
 1. git status(내 원격저장소와 내작업공간 비교해서 상태확인)
-[git사용설명서](https://github.com/hwanjong/MySearcher/tree/master/Documents)
+[git사용설명서](https://github.com/hwanjong/MySearcher/tree/master/Documents/github)
